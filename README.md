@@ -1,5 +1,7 @@
 # Star Trek: Armada – multiplayer fix and windowed mode
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/mfgakilae)
+
 Multiplayer games of *Star Trek: Armada* (Activision, 2000) end again and again with
 **"This network game is out of sync. You are advised to exit the game."**, often late in a
 match. The bug was never fixed officially.
